@@ -1,0 +1,116 @@
+/* Full page container */
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Form container */
+.signup-form {
+  background: #fff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 420px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Headings */
+.signup-form h3 {
+  margin-bottom: 25px;
+  font-weight: bold;
+  text-align: center;
+  color: #333;
+}
+
+/* Input fields */
+.form-group label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.form-control {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 14px;
+  width: 100%;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.form-control:focus {
+  border-color: #2193b0;
+  box-shadow: 0 0 6px rgba(33, 147, 176, 0.4);
+  outline: none;
+}
+
+/* Button styling */
+button.btn {
+  background: #21b032;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  width: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+button.btn:hover {
+  background: #17667a;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+/* Flash messages */
+.alert {
+  margin-bottom: 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  padding: 10px 15px;
+}
+
+.alert-success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.alert-danger {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .signup-form {
+    padding: 25px;
+  }
+  button.btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+body {
+    background-image: url('../img/background\ img.jpg'); /* relative path from CSS file */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    background-attachment: fixed; /* optional */
+}

@@ -1,0 +1,118 @@
+/* dustbin scene container */
+.bin-scene {
+  position: relative;
+  width: 350px;
+  margin: 10vh auto;
+  filter: drop-shadow(0 10px 25px rgba(0,0,0,0.25));
+}
+
+/* bin body image */
+.bin-body {
+  width: 200%;
+  display: block;
+  position: relative;
+  z-index: 1;
+  left: 40%;
+}
+
+/* bin lid animation */
+.bin-lid {
+  position: absolute;
+  width: 200%;
+  left: -50%;
+  top: -40px;
+  transform-origin: 85% 100%;
+  z-index: 3;
+  animation: lidOpen 1.1s ease-out forwards 0.2s;
+}
+
+/* login form popping out */
+.login-form {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: 40%;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  z-index: 5;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: popUp 0.9s ease-out forwards 0.8s;
+}
+
+/* form heading */
+.login-form h3 {
+  margin-bottom: 16px;
+  font-size: 20px;
+  text-align: center;
+  color: #333;
+}
+
+/* label styling */
+.login-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* input styling */
+.login-form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.login-form input:focus {
+  border-color: #3c91e6;
+}
+
+/* button styling */
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-form button:hover {
+  background: #45a049;
+}
+
+/* animations */
+@keyframes lidOpen {
+  0%   { transform: rotate(0deg); }
+  60%  { transform: rotate(-70deg); }
+  100% { transform: rotate(-45deg); }
+}
+
+@keyframes popUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* responsive tweak */
+@media (max-width: 420px) {
+  .bin-scene { width: 360px; }
+}
+body {
+    background-image: url('../img/background\ img.jpg'); /* relative path from CSS file */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    background-attachment: fixed; /* optional */
+}

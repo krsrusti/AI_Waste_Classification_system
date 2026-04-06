@@ -1,0 +1,53 @@
+{% extends "base.html" %}  
+{% block title %}Dashboard{% endblock %}  
+
+{% block content %}
+<style>
+  body { background-color: #ACE1AF; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+  h1 { color: #000000; font-weight: 700; margin-bottom: 50px; }
+  .card { transition: transform 0.3s, box-shadow 0.3s; border: none; overflow: hidden; border-radius: 30px; background: #FFFACD; }
+  .card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+  .card-title { font-weight: 600; color: #040404; margin-bottom: 15px; font-size: 1.4rem; }
+  .card-text { color: #000000; font-size: 120%; margin-bottom: 20px; line-height: 1.5; }
+  .card-body { padding: 40px 40px; }
+  .btn-primary { background-color: #3498db; border: none; font-weight: 500; padding: 10px 20px; border-radius: 8px; transition: background-color 0.3s; }
+  .btn-primary:hover { background-color: #2980b9; }
+  .btn-success { background-color: #2ecc71; border: none; font-weight: 500; padding: 10px 20px; border-radius: 8px; transition: background-color 0.3s; }
+  .btn-success:hover { background-color: #27ae60; }
+  .container { max-width: 1000px; }
+  @media (max-width: 768px) { .col-md-4 { margin-bottom: 30px; } }
+</style>
+
+<div class="container mt-5">
+  <h1 class="text-center">Welcome to RecyConnect</h1>
+  
+  <div class="row justify-content-center">
+    <!-- Bin-Scan Card -->
+    <div class="col-md-4">
+      <div class="card shadow-lg rounded">
+        <div class="card-body text-center">
+          <h5 class="card-title">Bin-Scan</h5>
+          <p class="card-text">
+            Bin-Scan is a waste segregation camera system that uses AI-powered vision to identify and categorize waste into different categories.
+          </p>
+          <!-- Launch Streamlit in new tab -->
+          <a href="{{ url_for('views.lets_scan') }}" target="_blank" class="btn btn-primary">Let's Scan</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ScrapTrack Card -->
+    <div class="col-md-4">
+      <div class="card shadow-lg rounded">
+        <div class="card-body text-center">
+          <h5 class="card-title">ScrapTrack</h5>
+          <p class="card-text">
+            ScrapTrack is a GPS-based solution designed to help users locate nearby scrap shops and recycling centers, by connecting people with the right disposal points.
+          </p>
+          <a href="{{ url_for('views.lets_track') }}" class="btn btn-success">Let's Track</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,22 @@
+Option 1: Start Streamlit manually first (simplest)
+
+Open a terminal.
+
+Navigate to your Streamlit app folder (waste_ui):
+
+cd "C:\Users\krsru\OneDrive\Desktop\Flask web app tutorial (2)\Flask web app tutorial\waste_ui"
+
+
+Run Streamlit:
+
+streamlit run app.py
+
+
+Wait until it says:
+
+Local URL: http://localhost:8501
+
+
+Now go to your Flask dashboard (http://127.0.0.1:5000/) and click Bin-Scan.
+
+✅ It should open Streamlit without errors.
